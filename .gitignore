@@ -1,0 +1,20 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Generated Standalone Bundle (rebuild anytime via `node scripts/build-standalone.mjs`)
+koma-standalone.html
+
+# Environment & Secrets
+.env
+.env.*
+
+# Editor & OS Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
